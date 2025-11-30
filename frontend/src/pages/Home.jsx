@@ -77,7 +77,7 @@ const Home = () => {
             <h1 className="hero-title">
               Hi, I'm <span className="gradient-text">Aldi Setyawan</span>
             </h1>
-            <p className="hero-subtitle">Full Stack Developer & Designer</p>
+            <p className="hero-subtitle">Human & Corporate Worker</p>
             <p className="hero-description">
               Crafting beautiful, functional, and user-centric digital experiences. 
               Specialized in building modern web applications with cutting-edge technologies.
@@ -106,7 +106,7 @@ const Home = () => {
           </div>
           <div className="hero-right">
             <div className="spline-container">
-              <Spline scene="https://prod.spline.design/NbVmy6DPLhY-5Lvg/scene.splinecode" />
+              <Spline scene="https://prod.spline.design/TdyWUzr8NEQOEndc/scene.splinecode" />
             </div>
           </div>
         </div>
